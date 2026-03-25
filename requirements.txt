@@ -1,0 +1,33 @@
+# ======================================================================================
+# Project Requirements: Introduction to complex network theory with applications to chess
+#
+# USAGE INSTRUCTIONS:
+# - This file contains only the core dependencies of the project.
+# - Versions are intentionally unpinned to facilitate installation across different machines.
+# - To install: pip install -r requirements.txt
+# ======================================================================================
+
+# --- Complex Networks Analysis ---
+networkx          # Graph creation and mathematical analysis
+igraph            # High-performance complex network analysis
+pymnet            # Multilayer network structures and visualization
+
+# --- Core Data Science ---
+numpy             # Numerical computing and arrays
+pandas            # Structured data manipulation and DataFrames
+scipy             # Advanced scientific algorithms and statistics
+
+# --- Chess Tools ---
+python-chess      # Comprehensive chess library (move generation, PGN parsing)
+pgn2data          # Conversion of PGN games to tabular format
+
+# --- Data Visualization and Interface ---
+matplotlib        # Essential static plot creation
+seaborn           # Advanced and aesthetic statistical visualization
+jupyterlab        # Interactive environment for running and testing analyses
+ipykernel         # Jupyter integration for VS Code
+
+# --- Custom Packages (Git Installation) ---
+# pyhvr: Tools by Prof. Haroldo V. Ribeiro for visualization and data processing.
+# Configured to download directly from the public repository (no local absolute paths).
+git+https://gitlab.com/hvribeiro/pyhvr.git
